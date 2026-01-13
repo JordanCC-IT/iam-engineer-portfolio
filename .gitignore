@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+__pycache__/
+
+# Python cache files
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# Flask instance / logs
+instance/
