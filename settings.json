@@ -1,0 +1,17 @@
+{
+  "sp": {
+    "entityId": "http://localhost:5000/metadata/",
+    "assertionConsumerService": {
+      "url": "http://localhost:5000/acs/",
+      "binding": "urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST"
+    }
+  },
+  "idp": {
+    "entityId": "https://trial-1622513.okta.com/app/exkz6bqetePNb3NPS697/sso/saml/metadata",
+    "singleSignOnService": {
+      "url": "https://trial-1622513.okta.com/app/exkz6bqetePNb3NPS697/sso/saml",
+      "binding": "urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect"
+    },
+    "x509cert": ""
+  }
+}
